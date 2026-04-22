@@ -1,0 +1,41 @@
+[
+  {
+    "id": "732271fd-a4f3-48ca-a6ee-05c25752a1b6",
+    "title": "cinento",
+    "slug": "c",
+    "description": "cinento",
+    "poster": "https://picsum.photos/600/900",
+    "videoUrl": "",
+    "streamUid": "916388f1b62829c1b820cdd0b1ef0d31",
+    "streamStatus": "ready",
+    "year": "2026",
+    "duration": "2h 10m",
+    "genre": "drama"
+  },
+  {
+    "id": "dfe98204-ee09-473d-a46f-2926b0676172",
+    "title": "kartal karda",
+    "slug": "s",
+    "description": "test fimklkkkkk",
+    "poster": "https://picsum.photos/600/900",
+    "videoUrl": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
+    "streamUid": "df2ff51bb30e3896bd77afc2804246f6",
+    "streamStatus": "ready",
+    "year": "2026",
+    "duration": "10",
+    "genre": "Drama Thriller"
+  },
+  {
+    "id": "1776770861922",
+    "title": "test film",
+    "slug": "t",
+    "description": "test film for cinento",
+    "poster": "https://picsum.photos/600/900",
+    "videoUrl": "",
+    "streamUid": "47081b81df2706e4fcf3d9136b1d9121",
+    "streamStatus": "draft",
+    "year": "2026",
+    "duration": "1h 36m",
+    "genre": "Drama Thriller"
+  }
+]
